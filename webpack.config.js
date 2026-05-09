@@ -12,10 +12,16 @@ module.exports = {
          loader: "html-loader",
         },
         {
-          test: /\.js$/,
-          exclude: /node_modules/,
-          use: "babel-loader"
-        },
+  test: /\.m?js$/,
+  exclude: /node_modules/,
+  use: {
+    loader: "babel-loader",
+    options: {
+      presets: ["@babel/preset-env"]
+    }
+  }
+},
+        
     ],
   },
   // Options: 'development', 'production', or 'none'
