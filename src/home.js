@@ -5,7 +5,7 @@ export default function loadHome() {
     homeWrapper.classList.add('home-container');
 
     const heading = document.createElement('h1');
-    heading.textContent = "Welcome to Restaurant";
+    heading.textContent = "Welcome to Dionis BBQ";
     homeWrapper.appendChild(heading);
 
     const image = document.createElement('img');
